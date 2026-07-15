@@ -7,7 +7,13 @@ terraform {
       version = "4.48.0" # <--- Força o download exato da versão do professor
     }
   }
+  backend "s3" {
+    bucket = "terraform-982088626978-us-east-1-an"
+    key    = "dev/terraform.tfstate"
+    region = "us-east-1"
+  }
 }
+
 
 provider "aws" {
   region = "us-east-1" # ou a região que estiver usando no curso
