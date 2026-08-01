@@ -20,9 +20,10 @@ resource "helm_release" "eks_helm_controller" {
     value = "aws-load-balancer-controller"
   }
 
-  # Adicione aqui os outros sets que você tinha no seu arquivo original, seguindo essa mesma estrutura:
-  # set {
-  #   name  = "outra_variavel"
-  #   value = "outro_valor"
-  # }
+  # ADICIONADO: Isso vai resolver o CrashLoopBackOff do Load Balancer
+  set {
+    name  = "serviceAccount.annotations.eks\\.amazonaws\\.com/role-arn"
+    value = aws_iam_role.eks_controler_role.arn
+    type  = "string"
+  }
 }

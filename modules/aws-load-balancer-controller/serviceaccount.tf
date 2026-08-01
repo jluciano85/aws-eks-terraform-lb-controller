@@ -1,4 +1,4 @@
-resource "kubernetes_service_account" "eks_controller_sa" {
+resource "kubernetes_service_account_v1" "eks_controller_sa" {
   metadata {
     name      = "aws-load-balancer-controller"
     namespace = "kube-system"
@@ -6,4 +6,5 @@ resource "kubernetes_service_account" "eks_controller_sa" {
       "eks.amazonaws.com/role-arn" = aws_iam_role.eks_controler_role.arn
     }
   }
+  automount_service_account_token = true
 }
