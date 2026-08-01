@@ -21,8 +21,16 @@ terraform {
 
 }
 
+terraform {
+  backend "s3" {
+    bucket = "terraform-982088626978-us-east-1-an"
+    key    = "dev/terraform.tfstate"
+    region = "us-east-1"
+  }
+}
+
 provider "aws" {
-  region = var.region
+  region = "us-east-1"
 }
 
 provider "kubernetes" {
@@ -46,3 +54,4 @@ provider "helm" {
     }
   }
 }
+
