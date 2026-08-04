@@ -1,3 +1,4 @@
+cat > README.md <<'EOF'
 # Terraform AWS EKS Module
 
 Este é um módulo Terraform reutilizável para provisionar infraestrutura EKS na AWS (VPC, Cluster, Node Group e Load Balancer Controller).
@@ -6,9 +7,9 @@ Este é um módulo Terraform reutilizável para provisionar infraestrutura EKS n
 
 ## 📚 Como usar este módulo
 
-Para ver um exemplo prático e funcional de como consumir este módulo agora, acesse a pasta [`examples/complete`](examples/complete/).
+Para ver um exemplo prático e funcional de como consumir este módulo, acesse a pasta [examples/complete](examples/complete/).
 
-Lá você encontrará os arquivos `main.tf`, `locals.tf`, `provider.tf` e `variables.tf` prontos para executar com instruções detalhadas.
+> **⚠️ Importante:** Ao copiar os arquivos do exemplo, não se esqueça de copiar também o arquivo `variables.tf`. Ele é essencial para definir a região da AWS.
 
 ---
 
@@ -24,10 +25,6 @@ Lá você encontrará os arquivos `main.tf`, `locals.tf`, `provider.tf` e `varia
 | <a name="requirement_helm"></a> [helm](#requirement\_helm) | ~> 2.12 |
 | <a name="requirement_kubernetes"></a> [kubernetes](#requirement\_kubernetes) | ~> 2.23 |
 
-## Providers
-
-No providers.
-
 ## Modules
 
 | Name | Source | Version |
@@ -36,10 +33,6 @@ No providers.
 | <a name="module_eks_cluster"></a> [eks\_cluster](#module\_eks\_cluster) | [./modules/cluster](https://github.com/jluciano85/terraform/tree/master/modules/cluster) | n/a |
 | <a name="module_eks_managed_node_group"></a> [eks\_managed\_node\_group](#module\_eks\_managed\_node\_group) | [./modules/managed-node-group](https://github.com/jluciano85/terraform/tree/master/modules/managed-node-group) | n/a |
 | <a name="module_eks_network"></a> [eks\_network](#module\_eks\_network) | [./modules/network](https://github.com/jluciano85/terraform/tree/master/modules/network) | n/a |
-
-## Resources
-
-No resources.
 
 ## Inputs
 
@@ -58,3 +51,4 @@ No resources.
 | <a name="output_endpoint"></a> [endpoint](#output\_endpoint) | n/a |
 | <a name="output_oidc"></a> [oidc](#output\_oidc) | n/a |
 <!-- END_TF_DOCS -->
+EOF
