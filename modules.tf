@@ -30,4 +30,5 @@ module "aws-load-balancer-controler" {
   cluster_endpoint = module.eks_cluster.endpoint
   cluster_ca_cert  = module.eks_cluster.certificate_authority
   cluster_name     = module.eks_cluster.cluster_name
+  vpc_id           = module.eks_network.vpc_id
 }

@@ -16,10 +16,10 @@ No providers.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_aws-load-balancer-controler"></a> [aws-load-balancer-controler](./modules/aws-load-balancer-controller/README.md) | ./modules/aws-load-balancer-controller | n/a |
-| <a name="module_eks_cluster"></a> [eks\_cluster](./modules/cluster/README.md) | ./modules/cluster | n/a |
-| <a name="module_eks_managed_node_group"></a> [eks\_managed\_node\_group](./modules/managed-node-group/README.md) | ./modules/managed-node-group | n/a |
-| <a name="module_eks_network"></a> [eks\_network](./modules/network/README.md) | ./modules/network | n/a |
+| <a name="module_aws-load-balancer-controler"></a> [aws-load-balancer-controler](#module\_aws-load-balancer-controler) | ./modules/aws-load-balancer-controller | n/a |
+| <a name="module_eks_cluster"></a> [eks\_cluster](#module\_eks\_cluster) | ./modules/cluster | n/a |
+| <a name="module_eks_managed_node_group"></a> [eks\_managed\_node\_group](#module\_eks\_managed\_node\_group) | ./modules/managed-node-group | n/a |
+| <a name="module_eks_network"></a> [eks\_network](#module\_eks\_network) | ./modules/network | n/a |
 
 ## Resources
 

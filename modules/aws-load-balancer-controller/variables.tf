@@ -25,3 +25,8 @@ variable "cluster_name" {
   type        = string
   description = "Nome do cluster EKS"
 }
+
+variable "vpc_id" {
+  type        = string
+  description = "ID da VPC do EKS Cluster"
+}
