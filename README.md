@@ -1,3 +1,19 @@
+# Terraform AWS EKS Module
+
+Este é um módulo Terraform reutilizável para provisionar infraestrutura EKS na AWS (VPC, Cluster, Node Group e Load Balancer Controller).
+
+---
+
+## 📚 Como usar este módulo
+
+Para ver um exemplo prático e funcional de como consumir este módulo, acesse a pasta [`examples/complete`](examples/complete/).
+
+Lá você encontrará os arquivos `main.tf`, `locals.tf`, `provider.tf` e `variables.tf` prontos para executar com instruções detalhadas.
+
+---
+
+## 📖 Documentação Técnica (Inputs / Outputs)
+
 <!-- BEGIN_TF_DOCS -->
 ## Requirements
 
