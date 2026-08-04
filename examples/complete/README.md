@@ -85,7 +85,9 @@ No resources.
 
 ## Inputs
 
-No inputs.
+| Name | Description | Type | Default | Required |
+|------|-------------|------|---------|:--------:|
+| <a name="input_region"></a> [region](#input\_region) | Região AWS para provisionar os recursos | `string` | `"us-east-1"` | no |
 
 ## Outputs
 
