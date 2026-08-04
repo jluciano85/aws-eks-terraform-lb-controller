@@ -6,7 +6,7 @@ Este é um módulo Terraform reutilizável para provisionar infraestrutura EKS n
 
 ## 📚 Como usar este módulo
 
-Para ver um exemplo prático e funcional de como consumir este módulo, acesse a pasta [`examples/complete`](examples/complete/).
+Para ver um exemplo prático e funcional de como consumir este módulo agora, acesse a pasta [`examples/complete`](examples/complete/).
 
 Lá você encontrará os arquivos `main.tf`, `locals.tf`, `provider.tf` e `variables.tf` prontos para executar com instruções detalhadas.
 
