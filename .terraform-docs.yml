@@ -1,0 +1,5 @@
+recursive:
+  enabled: true
+  path: modules
+
+github-base-url: https://github.com/jluciano85/terraform
